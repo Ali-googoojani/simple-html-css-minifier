@@ -1,0 +1,31 @@
+@media screen and (max-width:1300px) {
+    textarea{
+        max-width: 50%;
+    }
+}
+@media screen and (max-width:1000px) {
+    textarea{
+        max-width: 60%;
+    }
+}
+@media screen and (max-width:800px) {
+    textarea{
+        max-width: 70%;
+    }
+}
+
+
+@media screen and (max-width:650px) {
+    textarea{
+        max-width: 80%;
+    }
+}
+
+
+
+@media screen and (max-width:500px) {
+    textarea{
+        max-width: 92%;
+    }
+
+}
